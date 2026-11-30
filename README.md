@@ -47,12 +47,4 @@ Simulación de una auditoría completa en mi laboratorio aislado: reconocimiento
 - Egresado de Ingeniería en Informática, INACAP (2023–2026)
 - Analista Programador Fullstack, INACAP (2024)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FehuSentinel/FehuSentinel/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FehuSentinel/FehuSentinel/output/snake.svg" />
-    <img alt="contribuciones" src="https://raw.githubusercontent.com/FehuSentinel/FehuSentinel/output/snake-dark.svg" />
-  </picture>
-</p>
-
-<p align="center"><img src="assets/footer.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/hacker.svg" alt="Hacker setup" width="100%"/></p>

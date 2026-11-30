@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" font-family="'Fira Code',monospace">
-  <rect width="1000" height="90" fill="#0a0e13"/>
-  <path d="M0 35 H300 L320 12 L350 58 L380 35 H1000" fill="none" stroke="#3ddc97" stroke-width="2" stroke-dasharray="900" stroke-dashoffset="900"><animate attributeName="stroke-dashoffset" from="900" to="0" dur="3s" repeatCount="indefinite"/></path>
-  <text x="500" y="84" font-size="12" fill="#6b7f92" text-anchor="middle">connection closed by foreign host_</text>
-</svg>
