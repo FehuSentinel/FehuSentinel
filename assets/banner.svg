@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="'Fira Code','JetBrains Mono',monospace">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1a2430" stroke-width="1"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0a0e13" stop-opacity="0"/><stop offset="1" stop-color="#0a0e13" stop-opacity="0.9"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1000" height="300" fill="#0a0e13"/>
+  <rect width="1000" height="300" fill="url(#g)"/>
+  <!-- topology -->
+  <g stroke="#2a3a4a" stroke-width="1.5" fill="none">
+    <path id="p1" d="M600 150 L700 80 L820 80 L920 150"/>
+    <path id="p2" d="M600 150 L700 220 L820 220 L920 150"/>
+    <path id="p3" d="M700 80 L700 220"/>
+    <path id="p4" d="M820 80 L820 220"/>
+    <path d="M600 150 L920 150" stroke-dasharray="4 6"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle r="3.5" fill="#3ddc97"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+    <circle r="3.5" fill="#ffb454"><animateMotion dur="4.1s" repeatCount="indefinite" begin="0.8s"><mpath href="#p2"/></animateMotion></circle>
+    <circle r="3" fill="#3ddc97"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.3s"><mpath href="#p3"/></animateMotion></circle>
+    <circle r="3" fill="#ff5f56"><animateMotion dur="2.9s" repeatCount="indefinite" begin="1.4s"><mpath href="#p4"/></animateMotion></circle>
+  </g>
+  <g fill="#0a0e13" stroke-width="2">
+    <rect x="585" y="135" width="30" height="30" rx="4" stroke="#3ddc97"/>
+    <rect x="685" y="65" width="30" height="30" rx="4" stroke="#5ab0ff"/>
+    <rect x="805" y="65" width="30" height="30" rx="4" stroke="#5ab0ff"/>
+    <rect x="685" y="205" width="30" height="30" rx="4" stroke="#ffb454"/>
+    <rect x="805" y="205" width="30" height="30" rx="4" stroke="#ffb454"/>
+    <rect x="905" y="135" width="30" height="30" rx="4" stroke="#3ddc97"/>
+  </g>
+  <g font-size="10" fill="#6b7f92" text-anchor="middle">
+    <text x="600" y="185">FW</text><text x="700" y="115">CORE</text><text x="820" y="115">CLOUD</text>
+    <text x="700" y="255">IDS</text><text x="820" y="255">SIEM</text><text x="920" y="185">VPN</text>
+  </g>
+  <rect x="0" y="0" width="560" height="300" fill="#0a0e13" opacity="0.92"/>
+  <rect x="540" y="0" width="60" height="300" fill="url(#fade)" transform="scale(-1,1) translate(-600,0)"/>
+  <!-- text -->
+  <text x="48" y="70" font-size="13" fill="#3ddc97">root@fehusentinel:~# <tspan fill="#6b7f92">whoami</tspan></text>
+  <text x="48" y="140" font-size="46" font-weight="700" fill="#e6edf3">Mirko Olivares</text>
+  <text x="48" y="182" font-size="18" fill="#ffb454">Redes · Nube · Ciberseguridad</text>
+  <text x="48" y="222" font-size="13" fill="#6b7f92">Santiago, Chile  //  SOC · Cloud · Network Security</text>
+  <rect x="48" y="244" width="9" height="16" fill="#3ddc97"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</svg>

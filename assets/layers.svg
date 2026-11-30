@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="'Fira Code','JetBrains Mono',monospace">
+  <rect width="1000" height="330" fill="#0a0e13"/>
+  <g>
+    <rect x="10" y="10" width="313" height="310" rx="8" fill="#0f151c" stroke="#5ab0ff" stroke-opacity=".5"/>
+    <rect x="343" y="10" width="313" height="310" rx="8" fill="#0f151c" stroke="#ffb454" stroke-opacity=".5"/>
+    <rect x="676" y="10" width="313" height="310" rx="8" fill="#0f151c" stroke="#3ddc97" stroke-opacity=".5"/>
+  </g>
+  <g font-size="12" fill="#e6edf3">
+    <text x="30" y="42" font-size="15" font-weight="700" fill="#5ab0ff">[ 01 ] REDES</text>
+    <text x="30" y="76">› Segmentación VLAN</text>
+    <text x="30" y="106">› pfSense · firewalling</text>
+    <text x="30" y="136">› VPN WireGuard</text>
+    <text x="30" y="166">› Captura con Wireshark</text>
+    <text x="30" y="196">› Zeek · metadatos de red</text>
+    <text x="30" y="226">› Cisco Networking</text>
+    <text x="30" y="256">› TCP/IP · DNS · routing</text>
+
+    <text x="363" y="42" font-size="15" font-weight="700" fill="#ffb454">[ 02 ] NUBE</text>
+    <text x="363" y="76">› AWS Cloud Foundations</text>
+    <text x="363" y="106">› GCP · Azure</text>
+    <text x="363" y="136">› Proxmox · virtualización</text>
+    <text x="363" y="166">› Docker · contenedores</text>
+    <text x="363" y="196">› Linux · administración</text>
+    <text x="363" y="226">› Git · CI con Actions</text>
+
+    <text x="696" y="42" font-size="15" font-weight="700" fill="#3ddc97">[ 03 ] CIBERSEGURIDAD</text>
+    <text x="696" y="76">› SIEM · Wazuh</text>
+    <text x="696" y="106">› IDS/IPS · Suricata</text>
+    <text x="696" y="136">› Respuesta · TheHive 5</text>
+    <text x="696" y="166">› Threat intel · MISP · Cortex</text>
+    <text x="696" y="196">› MITRE ATT&amp;CK</text>
+    <text x="696" y="226">› Ethical hacking</text>
+    <text x="696" y="256">› Playbooks de IR</text>
+  </g>
+</svg>
