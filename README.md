@@ -8,7 +8,7 @@
 
 ## Perfil
 
-Estudiante de Ingeniería en Informática en INACAP (2023–2026). Me enfoco en **defender redes e infraestructura en la nube**: detectar tráfico anómalo, correlacionar eventos y responder a incidentes. Mi laboratorio personal de SOC corre sobre Proxmox.
+Egresado de Ingeniería en Informática de INACAP (2023–2026). Me enfoco en **defender redes e infraestructura en la nube**: detectar tráfico anómalo, correlacionar eventos y responder a incidentes. Mi laboratorio personal de SOC corre sobre Proxmox.
 
 ## Áreas
 
@@ -44,7 +44,7 @@ Simulación de una auditoría completa en mi laboratorio aislado: reconocimiento
 
 ## Formación
 
-- Ingeniería en Informática, INACAP (2023–2026)
+- Egresado de Ingeniería en Informática, INACAP (2023–2026)
 - Analista Programador Fullstack, INACAP (2024)
 
 <p align="center">
