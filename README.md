@@ -26,6 +26,12 @@ Stack defensivo completo, diseñado y mantenido por mí.
 - Playbooks de respuesta a incidentes documentados de punta a punta
 - Segmentación con VLANs y acceso remoto por WireGuard
 
+## Pentesting
+
+Simulación de una auditoría completa en mi laboratorio aislado: reconocimiento, enumeración web, explotación y reporte.
+
+<p align="center"><img src="assets/pentest.svg" alt="Simulación de pentesting en laboratorio" width="100%"/></p>
+
 ## Certificaciones
 
 | Certificación | Emisor | Área |

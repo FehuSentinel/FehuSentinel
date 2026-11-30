@@ -8,15 +8,15 @@
     <rect x="40" y="170" width="190" height="60" rx="6" fill="#0f151c" stroke="#5ab0ff"/><text x="135" y="195">Suricata</text><text x="135" y="213" fill="#6b7f92" font-size="10">IDS / IPS</text>
     <rect x="40" y="270" width="190" height="60" rx="6" fill="#0f151c" stroke="#5ab0ff"/><text x="135" y="295">Zeek</text><text x="135" y="313" fill="#6b7f92" font-size="10">metadatos de red</text>
 
-    <rect x="330" y="160" width="200" height="80" rx="6" fill="#0f151c" stroke="#3ddc97" stroke-width="2"/><text x="430" y="192" font-size="14" font-weight="700" fill="#3ddc97">Wazuh SIEM</text><text x="430" y="214" fill="#6b7f92" font-size="10">agentes · reglas propias · correlación</text>
+    <rect x="320" y="160" width="220" height="80" rx="6" fill="#0f151c" stroke="#3ddc97" stroke-width="2"/><text x="430" y="190" font-size="14" font-weight="700" fill="#3ddc97">Wazuh SIEM</text><text x="430" y="216" fill="#6b7f92" font-size="10">agentes · reglas · correlación</text>
 
     <rect x="620" y="90" width="170" height="60" rx="6" fill="#0f151c" stroke="#ffb454"/><text x="705" y="115">TheHive 5</text><text x="705" y="133" fill="#6b7f92" font-size="10">gestión de casos</text>
     <rect x="620" y="250" width="170" height="60" rx="6" fill="#0f151c" stroke="#ffb454"/><text x="705" y="275">Cortex</text><text x="705" y="293" fill="#6b7f92" font-size="10">VirusTotal · AbuseIPDB</text>
     <rect x="820" y="170" width="150" height="60" rx="6" fill="#0f151c" stroke="#ff5f56"/><text x="895" y="195">MISP</text><text x="895" y="213" fill="#6b7f92" font-size="10">IOC · threat intel</text>
   </g>
   <g stroke="#6b7f92" stroke-width="1.5" fill="none" marker-end="url(#a)">
-    <path d="M230 100 L330 185"/><path d="M230 200 L330 200"/><path d="M230 300 L330 215"/>
-    <path d="M530 185 L620 125"/><path d="M705 150 L705 250" stroke-dasharray="4 4"/>
+    <path d="M230 100 L320 185"/><path d="M230 200 L320 200"/><path d="M230 300 L320 215"/>
+    <path d="M540 185 L620 125"/><path d="M705 150 L705 250" stroke-dasharray="4 4"/>
     <path d="M790 280 L850 232"/><path d="M790 120 L850 168"/>
   </g>
   <text x="30" y="395" font-size="11" fill="#6b7f92">flujo: red → detección → correlación → caso → enriquecimiento → inteligencia</text>
